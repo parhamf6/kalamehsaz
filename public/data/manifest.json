@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-15T08:42:36.915Z",
+  "source": {
+    "name": "samanvp/persian-lexicon",
+    "url": "https://github.com/samanvp/persian-lexicon",
+    "license": "MIT",
+    "upstream": "Uppsala Persian Corpus (UPC), a modified Bijankhan corpus; upstream corpus terms are not stated in the repository"
+  },
+  "sources": [
+    "persian-words.txt",
+    "persian-words-2letter.txt",
+    "persian-words-3letter.txt",
+    "persian-words-4letter.txt",
+    "persian-words-5letter.txt",
+    "persian-words-6letter.txt",
+    "persian-words-7letter.txt",
+    "persian-words-8letter.txt",
+    "persian-words-9letter.txt",
+    "persian-words-10letter.txt"
+  ],
+  "minLength": 2,
+  "maxLength": 10,
+  "total": 61773,
+  "lengths": [
+    {
+      "length": 2,
+      "count": 328
+    },
+    {
+      "length": 3,
+      "count": 2412
+    },
+    {
+      "length": 4,
+      "count": 7248
+    },
+    {
+      "length": 5,
+      "count": 10839
+    },
+    {
+      "length": 6,
+      "count": 11995
+    },
+    {
+      "length": 7,
+      "count": 11098
+    },
+    {
+      "length": 8,
+      "count": 8741
+    },
+    {
+      "length": 9,
+      "count": 5716
+    },
+    {
+      "length": 10,
+      "count": 3396
+    }
+  ],
+  "notes": [
+    "Both the main lexicon and the nine fixed-length files are ingested; overlapping entries are deduplicated.",
+    "Arabic yeh/kaf are normalized to Persian yeh/kaf; diacritics, tatweel and ZWNJ are removed.",
+    "The source contains many misplaced ZWNJs (e.g. بزر‌گ، آ‌ن), so half-spaces are stripped rather than shown.",
+    "Words containing characters outside the Persian alphabet, including hamza forms, are excluded.",
+    "Malformed entries that duplicate a leading alef (e.g. آاورت) are excluded.",
+    "آ and ا are both stored so the original spelling can be displayed; folding happens at query time.",
+    "The source warns that it may contain offensive words. No profanity filtering is applied, by request."
+  ]
+}
