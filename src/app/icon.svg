@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="کلمه‌ساز">
-  <rect width="64" height="64" rx="16" fill="#0a1511"/>
-  <rect x="10" y="10" width="20" height="20" rx="5" fill="#2b7250"/>
-  <rect x="34" y="10" width="20" height="20" rx="5" fill="#d2b04e"/>
-  <rect x="10" y="34" width="20" height="20" rx="5" fill="#46564d"/>
-  <rect x="34" y="34" width="20" height="20" rx="5" fill="#f3eddd"/>
+  <rect width="64" height="64" rx="8" fill="#110e0b"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="8" fill="none" stroke="#c9a55f" stroke-opacity="0.35"/>
+  <rect x="8" y="8" width="48" height="48" rx="3" fill="none" stroke="#c9a55f" stroke-opacity="0.22"/>
+  <rect x="12" y="12" width="18" height="18" rx="2" fill="#3f6b4f"/>
+  <rect x="34" y="12" width="18" height="18" rx="2" fill="#c3a055"/>
+  <rect x="12" y="34" width="18" height="18" rx="2" fill="#514838"/>
+  <rect x="34" y="34" width="18" height="18" rx="2" fill="#c9a55f"/>
 </svg>
